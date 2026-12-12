@@ -1,5 +1,13 @@
 import type { Metadata } from "next";
-import { Megaphone, CalendarDays, Trophy, ArrowUpRight } from "lucide-react";
+import {
+  Megaphone,
+  CalendarDays,
+  Trophy,
+  ArrowUpRight,
+  FileText,
+  Video,
+  Camera,
+} from "lucide-react";
 
 const ENTRY_FORM_URL = "https://forms.gle/gcbFssqcNFnxtKK5A";
 
@@ -97,6 +105,14 @@ const guidelines: { title: string; body: React.ReactNode }[] = [
   },
 ];
 
+const videoQuestions = [
+  "What's your name and how old are you?",
+  "Where are you based? State of residence and geopolitical zone in Nigeria.",
+  "What do you do creatively and how long have you been practising as a creative writer or a visual artist?",
+  "How did you hear about the BLACKfrica December Challenge? Was it through social media, a friend, the BLACKfrica team, or another source?",
+  "Tell us about your submission. What inspired your artwork or writing, what makes it stand out, and why do you believe it deserves to win?",
+];
+
 const dates = [
   { label: "Submission Opens", value: "13th December, 2026 to 3rd January, 2027" },
   { label: "Winners Announcement", value: "27th January, 2027" },
@@ -177,6 +193,91 @@ export default function DecemberChallengePage() {
               </li>
             ))}
           </ol>
+
+          {/* What to prepare: mirrors the upload instructions in the entry form */}
+          <div className="space-y-5 pt-6">
+            <div className="text-center space-y-2">
+              <h2 className="font-mamakilo text-2xl sm:text-4xl text-text-primary">
+                Prepare Before You Enter
+              </h2>
+              <p className="text-sm sm:text-base text-text-secondary">
+                The entry form will ask you to upload these three things. Get
+                them ready first.
+              </p>
+            </div>
+
+            {/* Entry */}
+            <div className="p-5 sm:p-6 rounded-2xl bg-card-bg border border-card-border space-y-3 text-sm sm:text-base text-text-secondary leading-relaxed">
+              <h3 className="flex items-center gap-3 font-bold uppercase tracking-wide text-text-primary">
+                <FileText className="w-5 h-5 text-brand-gold shrink-0" />
+                1. Your Entry
+              </h3>
+              <p>
+                Upload your original piece, and share the story behind your
+                work. Please ensure your file meets the format requirements
+                before uploading.
+              </p>
+              <div>
+                <p className="font-semibold text-text-primary">Accepted file formats:</p>
+                <ul className="mt-1 space-y-1 list-disc pl-5">
+                  <li>
+                    <span className="font-semibold text-text-primary">Creative Writing:</span>{" "}
+                    PDF only (.pdf)
+                  </li>
+                  <li>
+                    <span className="font-semibold text-text-primary">Visual Art:</span>{" "}
+                    Image files only (.jpg, .jpeg, .png, etc.)
+                  </li>
+                </ul>
+              </div>
+              <p className="p-3 rounded-xl border border-brand-red/40 bg-brand-red/10 text-text-primary">
+                Please ensure your file matches your selected category.{" "}
+                <span className="font-semibold text-brand-red">
+                  Entries submitted in the wrong format will not be reviewed or
+                  judged.
+                </span>
+              </p>
+            </div>
+
+            {/* Video */}
+            <div className="p-5 sm:p-6 rounded-2xl bg-card-bg border border-card-border space-y-3 text-sm sm:text-base text-text-secondary leading-relaxed">
+              <h3 className="flex items-center gap-3 font-bold uppercase tracking-wide text-text-primary">
+                <Video className="w-5 h-5 text-brand-gold shrink-0" />
+                2. A 60-Second Introduction Video
+              </h3>
+              <p>
+                Please introduce yourself in a 60-second video using the
+                following questions as a guide:
+              </p>
+              <ol className="space-y-1.5 list-decimal pl-5">
+                {videoQuestions.map((q) => (
+                  <li key={q}>{q}</li>
+                ))}
+              </ol>
+              <p>
+                <span className="font-semibold text-text-primary">
+                  Keep your video within 60 seconds.
+                </span>{" "}
+                Be clear, concise and expressive. We want to know you,
+                understand your creative journey and hear why you believe your
+                submission deserves to be recognised.
+              </p>
+            </div>
+
+            {/* Headshot */}
+            <div className="p-5 sm:p-6 rounded-2xl bg-card-bg border border-card-border space-y-3 text-sm sm:text-base text-text-secondary leading-relaxed">
+              <h3 className="flex items-center gap-3 font-bold uppercase tracking-wide text-text-primary">
+                <Camera className="w-5 h-5 text-brand-gold shrink-0" />
+                3. A Clear Photograph of Yourself
+              </h3>
+              <p>
+                Please upload a professional headshot or a clear portrait of
+                yourself. Make sure your face is visible, the image is
+                well-lit, and it is not heavily filtered. Please upload a JPG,
+                JPEG, or PNG file.
+              </p>
+            </div>
+          </div>
 
           {/* Register CTA: placed after the guidelines so entrants read them first */}
           <div
