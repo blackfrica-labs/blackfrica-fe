@@ -2,12 +2,10 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
-import { useWalletStore } from '@/store/useWalletStore';
 import { collectionsData } from '@/data/collectionsData';
 import { ShieldCheck, Sparkles, Clock } from 'lucide-react';
 
 export default function MarketplacePage() {
-  const { openWalletModal } = useWalletStore();
   const [selectedAsset, setSelectedAsset] = useState(collectionsData[0]);
 
   return (
@@ -101,14 +99,12 @@ export default function MarketplacePage() {
 
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
                 <button
-                  onClick={openWalletModal}
                   className="flex-1 py-4 rounded-2xl bg-brand-gold hover:bg-brand-gold-hover text-black font-extrabold text-sm uppercase tracking-wider transition-all shadow-lg shadow-brand-gold-glow active:scale-95 text-center"
                 >
                   Buy Now for {selectedAsset.price}
                 </button>
 
                 <button
-                  onClick={openWalletModal}
                   className="flex-1 py-4 rounded-2xl border-2 border-border-primary hover:border-brand-gold text-text-primary font-extrabold text-sm uppercase tracking-wider transition-all bg-transparent hover:bg-bg-tertiary text-center"
                 >
                   Place Bid

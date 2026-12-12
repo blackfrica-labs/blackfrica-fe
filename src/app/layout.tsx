@@ -4,7 +4,6 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { WalletModal } from "@/components/WalletModal";
 import { SearchModal } from "@/components/SearchModal";
 
 const neueGalano = localFont({
@@ -109,7 +108,6 @@ export default function RootLayout({
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
-          <WalletModal />
           <SearchModal />
         </ThemeProvider>
       </body>

@@ -7,7 +7,6 @@ import { usePathname } from "next/navigation";
 import { Sun, Moon, Search, Menu, X } from "lucide-react";
 import { useThemeStore } from "@/store/useThemeStore";
 import { useAppStore } from "@/store/useAppStore";
-import { useWalletStore } from "@/store/useWalletStore";
 import { useIsMounted } from "@/hooks/useIsMounted";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -15,7 +14,6 @@ export const Navbar = () => {
   const pathname = usePathname();
   const { theme, toggleTheme } = useThemeStore();
   const { toggleSearch } = useAppStore();
-  const { isConnected, address, openWalletModal } = useWalletStore();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const mounted = useIsMounted();
@@ -165,18 +163,6 @@ export const Navbar = () => {
               <path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a74.56,74.56,0,0,0,64.3,0c.87.69,1.76,1.37,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,121.71,29.12,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,45.92,53.86,53,48.74,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,45.92,96.09,53,91,65.69,84.69,65.69Z" />
             </svg>
           </a>
-
-          {/* Wallet / Sign In Button */}
-          <button
-            onClick={openWalletModal}
-            className="flex items-center gap-2 px-4 py-2 rounded-xl bg-transparent text-text-primary border border-text-primary font-semibold text-xs sm:text-sm hover:bg-brand-gold hover:text-black transition-all active:scale-95 ml-1"
-          >
-            <span>
-              {isConnected && address
-                ? `${address.slice(0, 6)}...${address.slice(-4)}`
-                : "Sign in"}
-            </span>
-          </button>
         </div>
 
         {/* Mobile top bar controls */}
@@ -193,18 +179,6 @@ export const Navbar = () => {
               <path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a74.56,74.56,0,0,0,64.3,0c.87.69,1.76,1.37,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,121.71,29.12,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,45.92,53.86,53,48.74,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,45.92,96.09,53,91,65.69,84.69,65.69Z" />
             </svg>
           </a>
-
-          {/* Sign in / Wallet Button (Brought OUT to mobile top bar) */}
-          <button
-            onClick={openWalletModal}
-            className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-text-primary text-bg-primary font-semibold text-xs hover:bg-brand-gold hover:text-black transition-all active:scale-95"
-          >
-            <span>
-              {isConnected && address
-                ? `${address.slice(0, 4)}...${address.slice(-3)}`
-                : "Sign in"}
-            </span>
-          </button>
 
           {/* Mobile menu trigger */}
           <button
