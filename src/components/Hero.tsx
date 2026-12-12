@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { CardStack } from "./CardStack";
+import { CHALLENGE_PATH } from "./ChallengeBanner";
 import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -79,10 +80,10 @@ export const Hero = () => {
             </Link>
 
             <Link
-              href="/creators"
+              href={CHALLENGE_PATH}
               className="w-full sm:w-auto px-8 py-4 rounded-xl border-2 border-brand-gold text-text-primary font-extrabold text-base tracking-wider uppercase transition-all bg-transparent hover:bg-bg-tertiary flex items-center justify-center gap-2 active:scale-95"
             >
-              <span>JOIN AS A CREATOR</span>
+              <span>JOIN THE DECEMBER CHALLENGE</span>
             </Link>
           </motion.div>
         </div>
