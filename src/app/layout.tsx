@@ -5,6 +5,7 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { SearchModal } from "@/components/SearchModal";
+import { ChallengeBanner } from "@/components/ChallengeBanner";
 
 const neueGalano = localFont({
   src: [
@@ -105,6 +106,7 @@ export default function RootLayout({
       </head>
       <body className="bg-bg-primary text-text-primary font-sans font-light antialiased min-h-screen flex flex-col justify-between selection:bg-brand-gold selection:text-black">
         <ThemeProvider>
+          <ChallengeBanner />
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
