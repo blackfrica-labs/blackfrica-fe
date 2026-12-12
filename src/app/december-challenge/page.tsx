@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { Megaphone, CalendarDays, Trophy } from "lucide-react";
+import { Megaphone, CalendarDays, Trophy, ArrowUpRight } from "lucide-react";
+
+const ENTRY_FORM_URL = "https://forms.gle/gcbFssqcNFnxtKK5A";
 
 export const metadata: Metadata = {
   title: "December Challenge: A Naija Christmas Story | BLACKfrica",
@@ -26,12 +28,12 @@ const guidelines: { title: string; body: React.ReactNode }[] = [
       <>
         Visit{" "}
         <a
-          href="https://www.blackfrica.xyz"
+          href="#register"
           className="font-semibold text-brand-gold hover:underline"
         >
           www.blackfrica.xyz
         </a>{" "}
-        to register. Complete your details and upload your introduction video
+        to register using the entry form at the end of these guidelines. Complete your details and upload your introduction video
         and a clear headshot.
       </>
     ),
@@ -175,6 +177,33 @@ export default function DecemberChallengePage() {
               </li>
             ))}
           </ol>
+
+          {/* Register CTA: placed after the guidelines so entrants read them first */}
+          <div
+            id="register"
+            className="scroll-mt-24 p-6 sm:p-8 rounded-3xl bg-[#673301] text-[#F5EEEE] text-center space-y-4"
+          >
+            <h3 className="font-mamakilo text-2xl sm:text-3xl">
+              Ready to enter?
+            </h3>
+            <p className="text-sm sm:text-base text-[#F5EEEE]/85 max-w-xl mx-auto">
+              Make sure you have followed every step above, then fill the entry
+              form and upload your entry, introduction video and headshot.
+            </p>
+            <a
+              href={ENTRY_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#F2B705] hover:bg-[#ffc61a] text-[#673301] font-extrabold uppercase tracking-wider transition-all active:scale-95"
+            >
+              Register &amp; Submit Your Entry
+              <ArrowUpRight className="w-5 h-5" />
+            </a>
+            <p className="text-xs text-[#F5EEEE]/70">
+              Opens in Google Forms. You will need to sign in with a Google
+              account to upload files.
+            </p>
+          </div>
         </section>
 
         {/* 3. Dates & 4. Prizes */}
