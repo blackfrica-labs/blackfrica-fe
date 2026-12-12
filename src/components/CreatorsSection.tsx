@@ -1,53 +1,49 @@
-'use client';
+"use client";
 
-import React from 'react';
-import Image from 'next/image';
-import { creatorsData } from '@/data/creatorsData';
-import { useAppStore, CategoryFilter } from '@/store/useAppStore';
-import { ShieldCheck, UserPlus, Sparkles } from 'lucide-react';
-import { motion } from 'framer-motion';
+import React from "react";
+import Image from "next/image";
+import { creatorsData } from "@/data/creatorsData";
+import { useAppStore, CategoryFilter } from "@/store/useAppStore";
+import { ShieldCheck, UserPlus, Sparkles } from "lucide-react";
+import { motion } from "framer-motion";
 
 export const CreatorsSection = () => {
   const { activeCreatorCategory, setActiveCreatorCategory } = useAppStore();
 
   const categories: { id: CategoryFilter; label: string }[] = [
-    { id: 'all', label: 'ALL CREATORS' },
-    { id: 'models', label: 'MODELS' },
-    { id: 'artists', label: 'ARTISTS' },
-    { id: 'stylists', label: 'STYLISTS' },
-    { id: 'hybrid', label: 'HYBRIDS' },
+    { id: "all", label: "ALL CREATORS" },
+    { id: "models", label: "MODELS" },
+    { id: "artists", label: "ARTISTS" },
+    { id: "stylists", label: "STYLISTS" },
+    { id: "hybrid", label: "HYBRIDS" },
   ];
 
-  const filteredCreators = activeCreatorCategory === 'all'
-    ? creatorsData
-    : creatorsData.filter(c => c.category === activeCreatorCategory);
+  const filteredCreators =
+    activeCreatorCategory === "all"
+      ? creatorsData
+      : creatorsData.filter((c) => c.category === activeCreatorCategory);
 
   return (
     <section className="py-16 bg-bg-primary transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6 border-b border-border-primary pb-6">
           <div>
-            <div className="flex items-center gap-2 text-brand-gold font-mono text-xs uppercase tracking-widest mb-2">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Verified African Talent</span>
-            </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold uppercase text-text-primary tracking-tight">
-              FEATURED <span className="text-brand-gold">CREATORS</span>
+              FEATURED <span className="text-brand-gold">CONTRIBUTORS</span>
             </h2>
           </div>
 
           {/* Filter buttons matching Figma */}
           <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
-            {categories.map(cat => (
+            {categories.map((cat) => (
               <button
                 key={cat.id}
                 onClick={() => setActiveCreatorCategory(cat.id)}
                 className={`px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider transition-all whitespace-nowrap ${
                   activeCreatorCategory === cat.id
-                    ? 'bg-brand-gold text-black shadow-md'
-                    : 'bg-bg-tertiary text-text-secondary hover:bg-card-bg border border-border-primary'
+                    ? "bg-brand-gold text-black shadow-md"
+                    : "bg-bg-tertiary text-text-secondary hover:bg-card-bg border border-border-primary"
                 }`}
               >
                 {cat.label}
@@ -91,7 +87,7 @@ export const CreatorsSection = () => {
                         className="object-cover"
                       />
                     </div>
-                    
+
                     <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase font-mono bg-brand-gold-glow text-brand-gold border border-brand-gold-border">
                       {creator.role}
                     </span>
@@ -114,8 +110,12 @@ export const CreatorsSection = () => {
                 {/* Stats & Action */}
                 <div className="pt-4 border-t border-border-primary flex items-center justify-between">
                   <div>
-                    <span className="text-[10px] uppercase font-mono text-text-muted block">Volume</span>
-                    <span className="text-xs font-bold text-text-primary">{creator.totalVolume}</span>
+                    <span className="text-[10px] uppercase font-mono text-text-muted block">
+                      Volume
+                    </span>
+                    <span className="text-xs font-bold text-text-primary">
+                      {creator.totalVolume}
+                    </span>
                   </div>
 
                   <button className="px-4 py-2 rounded-xl bg-brand-gold hover:bg-brand-gold-hover text-black font-bold text-xs transition-all flex items-center gap-1.5 shadow-sm">
