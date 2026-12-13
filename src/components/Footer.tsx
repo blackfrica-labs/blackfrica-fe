@@ -33,9 +33,8 @@ export const Footer = () => {
               </div>
             </Link>
             <p className="text-xs text-text-secondary leading-relaxed">
-              Bridging African modeling, fashion, art, and digital ownership
-              on-chain. Transforming cultural provenance into globally
-              accessible value.
+              A digital home for African fashion, modelling, art and
+              storytelling. Built by Africans, for Africans, with Africans.
             </p>
             <div className="flex items-center gap-3 text-text-secondary pt-2">
               <a
@@ -87,21 +86,21 @@ export const Footer = () => {
                   href="/about"
                   className="hover:text-brand-gold transition-colors"
                 >
-                  Mission & Provenance
+                  About Us
                 </Link>
               </li>
             </ul>
           </div>
 
 
-          {/* Newsletter / Web3 */}
+          {/* Newsletter */}
           <div>
             <h4 className="text-xs font-mono font-bold uppercase tracking-widest text-brand-gold mb-4">
               Join the community
             </h4>
             <p className="text-xs text-text-secondary mb-4">
-              Subscribe for new creator drops, collection mints, and cultural
-              provenance updates.
+              Subscribe for new collections, creator stories, challenges and
+              community updates.
             </p>
             <div className="flex items-center">
               <input
@@ -122,8 +121,7 @@ export const Footer = () => {
             reserved.
           </p>
           <div className="flex items-center gap-6 font-mono text-[11px]">
-            <span>Powered by Arc L1 & Smart Contracts</span>
-            <span>Sub-second Finality</span>
+            <span>By Africans, for Africans, with Africans.</span>
           </div>
         </div>
       </div>

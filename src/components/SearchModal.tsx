@@ -80,7 +80,7 @@ export const SearchModal = () => {
                           {col.title}
                         </h5>
                         <p className="text-xs text-text-muted">
-                          by {col.creator} • {col.price}
+                          by {col.creator}
                         </p>
                       </div>
                     </div>

@@ -67,9 +67,9 @@ const mamaKilo = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "BLACKfrica | On-Chain African Modeling, Fashion & Art",
+  title: "BLACKfrica | African Fashion, Modelling, Art & Culture",
   description:
-    "Bridging African modeling, fashion, art, and digital ownership. Redefining cultural provenance into on-chain assets that empower models and connect global fans.",
+    "Building a digital knowledge infrastructure made easily accessible for Africa, by Africans, for Africans, with Africans. Discover African fashion, modelling, art and culture.",
 };
 
 export default function RootLayout({
