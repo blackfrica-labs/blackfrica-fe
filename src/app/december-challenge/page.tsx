@@ -150,7 +150,7 @@ export default function DecemberChallengePage() {
   return (
     <div className="bg-bg-primary transition-colors">
       {/* 1. Announcement */}
-      <section className="bg-[#673301] text-[#F5EEEE]">
+      <section className="bg-[#4A2401] text-[#F5EEEE]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 text-center space-y-6">
           <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full border border-[#F2B705]/40 text-[#F2B705] text-xs font-semibold uppercase tracking-widest">
             <Megaphone className="w-3.5 h-3.5" />
@@ -158,10 +158,19 @@ export default function DecemberChallengePage() {
           </div>
 
           <h1 className="font-mamakilo text-3xl sm:text-5xl lg:text-6xl leading-tight">
-            The BLACKfrica December Challenge: A Naija Christmas Story
+            The BLACKfrica December Challenge
           </h1>
 
-          <p className="inline-block px-6 py-2 rounded-full bg-[#F2B705] text-[#673301] font-bold text-base sm:text-lg">
+          <p className="text-lg sm:text-2xl font-semibold">
+            <span className="text-[#F2B705]">Themed:</span> A Naija Christmas
+            Story
+          </p>
+
+          <p className="text-base sm:text-xl italic text-[#F5EEEE]/90">
+            What does Christmas in a traditional Naija home mean to you?
+          </p>
+
+          <p className="inline-block px-6 py-2 rounded-full bg-[#F2B705] text-[#4A2401] font-bold text-base sm:text-lg">
             ₦150k+ in prizes and rewards.
           </p>
 
@@ -173,7 +182,7 @@ export default function DecemberChallengePage() {
             {categories.map((c) => (
               <span
                 key={c}
-                className="px-5 py-2 rounded-full bg-[#F5EEEE] text-[#673301] text-sm font-semibold"
+                className="px-5 py-2 rounded-full bg-[#F5EEEE] text-[#4A2401] text-sm font-semibold"
               >
                 {c}
               </span>
