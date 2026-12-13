@@ -32,18 +32,19 @@ export const CollectionsGrid = () => {
               className="md:col-span-8 lg:col-span-9 flex flex-col items-start text-left space-y-4 sm:space-y-5"
             >
               <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-text-primary font-mamakilo leading-tight">
-                BLACKfrica NFT Ecosystem
+                The BLACKfrica Ecosystem
               </h2>
 
               <p className="text-sm sm:text-base md:text-lg text-text-secondary max-w-full font-normal leading-relaxed">
-                BLACKfrica transforms its fashion editorials, model campaigns,
-                and styled photography into limited-edition digital collectibles
-                (NFTs) - giving fans, collectors, and brands a new way to
-                support and engage with African modelling culture.
+                BLACKfrica brings African fashion, modelling, art and
+                storytelling together in one digital home, preserving our
+                culture and making it easy for anyone, anywhere to discover,
+                learn from and celebrate. We give creators a platform to be
+                seen, credited and rewarded, and give fans, partners and brands
+                a direct way to support them.
                 <br />
                 <br />
-                Every photoshoot becomes a collectible. Every model becomes a
-                digital icon.
+                Every story is preserved. Every creator is celebrated.
               </p>
             </motion.div>
 
@@ -58,7 +59,7 @@ export const CollectionsGrid = () => {
               <div className="relative w-full max-w-[260px] sm:max-w-sm md:max-w-md h-[260px] sm:h-[340px] md:h-[420px] lg:h-[480px]">
                 <Image
                   src="/assets/face-model-1.png"
-                  alt="BLACKfrica NFT Ecosystem Asset"
+                  alt="BLACKfrica Ecosystem portrait"
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-contain object-center scale-90 sm:scale-85 origin-center transition-transform"
@@ -71,7 +72,10 @@ export const CollectionsGrid = () => {
       </section>
 
       {/* 2. Second Section: Featured Collections Cards */}
-      <section className="w-full bg-bg-secondary border-t border-border-primary py-16 sm:py-24 transition-colors">
+      <section
+        id="collections"
+        className="scroll-mt-20 w-full bg-bg-secondary border-t border-border-primary py-16 sm:py-24 transition-colors"
+      >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Section Title */}
           <motion.div
