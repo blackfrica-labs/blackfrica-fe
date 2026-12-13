@@ -22,7 +22,7 @@ export const collectionsData: CollectionItem[] = [
   },
   {
     id: 'col-2',
-    title: 'Sacred Braid Provenance #04',
+    title: 'Sacred Braid Heritage',
     creator: 'Tae Alvón',
     creatorAvatar: '/assets/hero-model-2.png',
     category: 'art',

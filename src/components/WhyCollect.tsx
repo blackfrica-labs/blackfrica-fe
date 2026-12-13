@@ -17,7 +17,7 @@ const pct = (px: number) => `${(px / FRAME_W) * 100}%`;
 
 const points = [
   { text: "Access to IRL and virtual events.", x: 76, y: 174 },
-  { text: "Voting rights on future collections.", x: 183, y: 226 },
+  { text: "A say in shaping future collections.", x: 183, y: 226 },
   { text: "Exclusive behind-the-scenes content.", x: 291, y: 278 },
   { text: "Early access to fashion and art collaboration", x: 395, y: 330 },
 ];

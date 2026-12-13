@@ -8,7 +8,7 @@ import { motion } from "framer-motion";
 
 export const Hero = () => {
   const coloredPart = "Bridging African Modeling, Fashion, Art, and ";
-  const monochromePart = "Digital Ownership...";
+  const monochromePart = "Digital Knowledge...";
 
   // Brand color sequence in exact user order: Green, Red, Gold, Brown, Black
   const colorCycle = [

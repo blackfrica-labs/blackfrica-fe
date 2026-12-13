@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
@@ -60,13 +61,16 @@ export const StorySection: React.FC<StorySectionProps> = ({ children }) => {
               by people around the globe.
             </p>
 
-            <button className="border border-border-primary hover:border-border-secondary tracking-wider p-4 rounded-md inline-flex gap-2">
-              View all collections{" "}
+            <Link
+              href="/#collections"
+              className="border border-border-primary hover:border-border-secondary tracking-wider p-4 rounded-md inline-flex gap-2"
+            >
+              Explore collections{" "}
               <span>
                 {" "}
                 <ArrowRight />{" "}
               </span>
-            </button>
+            </Link>
           </motion.div>
 
           {/* Right Column: Three Stacked Pictures */}
