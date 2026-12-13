@@ -58,9 +58,8 @@ export const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-base sm:text-lg md:text-xl lg:text-2xl text-text-secondary max-w-4xl lg:max-w-5xl leading-relaxed font-normal"
           >
-            To redefine the value of African modeling by turning creativity,
-            identity, and culture into on-chain assets that empower models and
-            connect global fans.
+            Building a digital knowledge Infrastructure made easily accessible
+            for Africa - by Africans, for Africans, with Africans.
           </motion.p>
 
           {/* CTA Action Buttons matching Figma frame 16 */}
