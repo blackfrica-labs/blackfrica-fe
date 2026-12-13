@@ -2,7 +2,6 @@
 
 import { useAppStore } from "@/store/useAppStore";
 import { collectionsData } from "@/data/collectionsData";
-import { creatorsData } from "@/data/creatorsData";
 import { Search, X, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -22,13 +21,6 @@ export const SearchModal = () => {
       )
     : collectionsData.slice(0, 3);
 
-  const filteredCreators = searchQuery
-    ? creatorsData.filter(
-        (c) =>
-          c.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          c.role.toLowerCase().includes(searchQuery.toLowerCase()),
-      )
-    : creatorsData.slice(0, 3);
 
   return (
     <AnimatePresence>
@@ -46,7 +38,7 @@ export const SearchModal = () => {
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search African models, fashion assets, creators..."
+              placeholder="Search collections..."
               className="w-full pl-12 pr-10 py-4 rounded-2xl bg-bg-tertiary border border-border-primary text-text-primary placeholder-text-muted font-medium focus:outline-none focus:ring-2 focus:ring-brand-gold text-base"
               autoFocus
             />
@@ -89,44 +81,6 @@ export const SearchModal = () => {
                         </h5>
                         <p className="text-xs text-text-muted">
                           by {col.creator} • {col.price}
-                        </p>
-                      </div>
-                    </div>
-                    <ArrowUpRight className="w-4 h-4 text-text-muted group-hover:text-brand-gold transition-transform" />
-                  </Link>
-                ))}
-              </div>
-            </div>
-
-            {/* Creators matching search */}
-            <div>
-              <h4 className="text-xs font-mono uppercase font-bold text-text-muted mb-3 tracking-wider">
-                Creators ({filteredCreators.length})
-              </h4>
-              <div className="space-y-2">
-                {filteredCreators.map((cr) => (
-                  <Link
-                    key={cr.id}
-                    href="/creators"
-                    onClick={() => setSearchOpen(false)}
-                    className="flex items-center justify-between p-3 rounded-xl bg-bg-secondary hover:bg-bg-tertiary border border-border-primary transition-all group"
-                  >
-                    <div className="flex items-center gap-3">
-                      <div className="relative w-10 h-10 rounded-full overflow-hidden border border-brand-gold">
-                        <Image
-                          src={cr.avatar}
-                          alt={cr.name}
-                          fill
-                          sizes="40px"
-                          className="object-cover"
-                        />
-                      </div>
-                      <div>
-                        <h5 className="text-sm font-bold text-text-primary group-hover:text-brand-gold transition-colors">
-                          {cr.name}
-                        </h5>
-                        <p className="text-xs text-text-muted">
-                          {cr.role} • {cr.followers} Followers
                         </p>
                       </div>
                     </div>
