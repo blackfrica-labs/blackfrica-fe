@@ -29,8 +29,6 @@ export const Navbar = () => {
 
   const navLinks = [
     { name: "Home", href: "/" },
-    { name: "Collections", href: "/collections" },
-    { name: "Marketplace", href: "/marketplace" },
     { name: "About", href: "/about" },
   ];
 

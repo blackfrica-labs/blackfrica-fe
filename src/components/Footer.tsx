@@ -9,7 +9,7 @@ export const Footer = () => {
   return (
     <footer className="bg-bg-secondary text-text-primary border-t border-border-primary transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Brand Col */}
           <div className="md:col-span-1 space-y-4">
             <Link href="/" className="flex items-center group">
@@ -76,10 +76,10 @@ export const Footer = () => {
             <ul className="space-y-2.5 text-sm text-text-secondary">
               <li>
                 <Link
-                  href="/collections"
+                  href="/december-challenge"
                   className="hover:text-brand-gold transition-colors"
                 >
-                  Art Collections
+                  December Challenge
                 </Link>
               </li>
               <li>
@@ -93,38 +93,6 @@ export const Footer = () => {
             </ul>
           </div>
 
-          {/* Categories */}
-          <div>
-            <h4 className="text-xs font-mono font-bold uppercase tracking-widest text-brand-gold mb-4">
-              Categories
-            </h4>
-            <ul className="space-y-2.5 text-sm text-text-secondary">
-              <li>
-                <Link
-                  href="/collections"
-                  className="hover:text-brand-gold transition-colors"
-                >
-                  African Modeling
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/collections"
-                  className="hover:text-brand-gold transition-colors"
-                >
-                  Avant-Garde Fashion
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/collections"
-                  className="hover:text-brand-gold transition-colors"
-                >
-                  Braided Sculptural Art
-                </Link>
-              </li>
-            </ul>
-          </div>
 
           {/* Newsletter / Web3 */}
           <div>

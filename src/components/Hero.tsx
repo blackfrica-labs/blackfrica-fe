@@ -71,7 +71,7 @@ export const Hero = () => {
             className="flex flex-col sm:flex-row items-center gap-4 pt-4 w-full sm:w-auto"
           >
             <Link
-              href="/collections"
+              href="/#collections"
               className="w-full sm:w-auto px-8 py-4 rounded-xl bg-brand-gold hover:bg-brand-gold-hover text-black font-extrabold text-base tracking-wider uppercase transition-all shadow-lg hover:shadow-brand-gold-glow flex items-center justify-center gap-2 group active:scale-95"
             >
               <span>EXPLORE NOW</span>

@@ -61,7 +61,7 @@ export const SearchModal = () => {
                 {filteredCollections.map((col) => (
                   <Link
                     key={col.id}
-                    href="/collections"
+                    href="/#collections"
                     onClick={() => setSearchOpen(false)}
                     className="flex items-center justify-between p-3 rounded-xl bg-bg-secondary hover:bg-bg-tertiary border border-border-primary transition-all group"
                   >

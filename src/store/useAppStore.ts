@@ -6,8 +6,6 @@ interface AppState {
   toggleSearch: () => void;
   searchQuery: string;
   setSearchQuery: (query: string) => void;
-  activeCollectionCategory: string;
-  setActiveCollectionCategory: (category: string) => void;
 }
 
 export const useAppStore = create<AppState>((set) => ({
@@ -16,6 +14,4 @@ export const useAppStore = create<AppState>((set) => ({
   toggleSearch: () => set((state) => ({ searchOpen: !state.searchOpen })),
   searchQuery: '',
   setSearchQuery: (query) => set({ searchQuery: query }),
-  activeCollectionCategory: 'all',
-  setActiveCollectionCategory: (category) => set({ activeCollectionCategory: category }),
 }));
